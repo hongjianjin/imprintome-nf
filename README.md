@@ -104,8 +104,13 @@ imprintome-nf is released under the [Apache License 2.0](LICENSE).
 
 ## Citations
 
-If you use imprintome-nf, please cite imprintomeR (Zenodo DOI [10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652))
-and the tools it builds on: minfi, ewastools (whose control-probe and SNP checks imprintomeR
+If you use imprintome-nf, please cite imprintomeR:
+
+> Jin H, Wu G. imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis. *Bioinformatics* 2026; btag904. https://doi.org/10.1093/bioinformatics/btag904
+
+The imprintomeR software is archived at Zenodo: [10.5281/zenodo.23741652](https://doi.org/10.5281/zenodo.23741652).
+
+Please also cite the tools it builds on: minfi, ewastools (whose control-probe and SNP checks imprintomeR
 reimplements; Heiss and Just 2018) and [Nextflow](https://pubmed.ncbi.nlm.nih.gov/28398311/).
 The pipeline structure follows the [nf-core](https://nf-co.re) framework
 ([Ewels et al. 2020](https://doi.org/10.1038/s41587-020-0439-x)).
